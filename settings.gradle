@@ -1,0 +1,2 @@
+rootProject.name = "IsaacModLauncher"
+include ':app'
